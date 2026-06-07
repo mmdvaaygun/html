@@ -1,0 +1,162 @@
+/* Ümumi tənzimləmələr */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+/* Göy rəngli endirim banneri */
+.top-banner {
+    background-color: #05360c;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Əsas Header Konteyneri */
+.main-header {
+    background-color: #ffffff;
+    padding: 10px 40px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Üst sətir */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.main-logo {
+    height: 35px;
+}
+
+.sub-logo {
+    height: 25px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4f4f4f;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.nav-links a.red-text {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+.header-right-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.phone-number {
+    color: #02071a;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.btn-payment {
+    border: 1px solid #28a745;
+    background: transparent;
+    color: #28a745;
+    padding: 8px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-login {
+    background-color: #344155;
+    border: none;
+    color: #f0eaea;
+    padding: 8px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.lang-selector {
+    font-weight: 500;
+    cursor: pointer;
+    color: #333;
+}
+
+/* Alt sətir (Kataloq və Axtarış) */
+.header-bottom {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-top: 5px;
+}
+
+.catalog-btn {
+    background-color: transparent;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: #052509;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.search-container {
+    flex: 1;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 12px 20px;
+    background-color: #f0f2f6;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+.user-icons {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.icon-item {
+    font-size: 20px;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.icon-item:hover {
+    color: #3d1515;
+}
+
+.cv_image{
+  width: 300px;
+  object-fit: cover;
+}
